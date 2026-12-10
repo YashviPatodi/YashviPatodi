@@ -1,4 +1,10 @@
-<a href="https://github.com/YashviPatodi?tab=repositories"><img src="assets/hero.png" width="100%" alt="Proof of Work. Yashvi Patodi, AI/ML engineer. Play my work."></a>
+<img src="assets/hero.png" width="100%" alt="Proof of Work. Yashvi Patodi, AI/ML engineer.">
+
+<p align="center">
+<a href="https://github.com/YashviPatodi?tab=repositories"><img src="assets/btn-work.png" width="180" alt="See my work"></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/yashvipatodi/"><img src="assets/btn-connect.png" width="150" alt="Connect with me on LinkedIn"></a>
+</p>
 
 <table>
 <tr>
